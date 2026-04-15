@@ -1,0 +1,136 @@
+import { TarotCard } from '../types/tarot';
+
+export const majorArcana: TarotCard[] = [
+  {
+    id: 'major-00', nameZh: '愚者', nameEn: 'The Fool', number: 0,
+    arcana: 'major', symbolUnicode: '☆', element: '以太', gradientKey: 'major',
+    keywordsZh: ['新開始', '冒險', '天真', '自由', '潛力'],
+    keywordsReversedZh: ['魯莽', '缺乏方向', '不負責任'],
+  },
+  {
+    id: 'major-01', nameZh: '魔術師', nameEn: 'The Magician', number: 1,
+    arcana: 'major', symbolUnicode: '∞', element: '風', gradientKey: 'major',
+    keywordsZh: ['意志力', '技巧', '創造力', '資源', '顯化'],
+    keywordsReversedZh: ['操控', '欺騙', '意志薄弱'],
+  },
+  {
+    id: 'major-02', nameZh: '女祭司', nameEn: 'The High Priestess', number: 2,
+    arcana: 'major', symbolUnicode: '☽', element: '水', gradientKey: 'major',
+    keywordsZh: ['直覺', '神秘', '內在知識', '潛意識', '靜默'],
+    keywordsReversedZh: ['秘密隱瞞', '忽略直覺', '表面知識'],
+  },
+  {
+    id: 'major-03', nameZh: '女皇', nameEn: 'The Empress', number: 3,
+    arcana: 'major', symbolUnicode: '♀', element: '土', gradientKey: 'major',
+    keywordsZh: ['豐盛', '母性', '創造', '自然', '感官'],
+    keywordsReversedZh: ['依賴', '創意阻塞', '過度保護'],
+  },
+  {
+    id: 'major-04', nameZh: '皇帝', nameEn: 'The Emperor', number: 4,
+    arcana: 'major', symbolUnicode: '♂', element: '火', gradientKey: 'major',
+    keywordsZh: ['權威', '結構', '穩定', '父性', '領導'],
+    keywordsReversedZh: ['獨裁', '缺乏紀律', '控制慾'],
+  },
+  {
+    id: 'major-05', nameZh: '教皇', nameEn: 'The Hierophant', number: 5,
+    arcana: 'major', symbolUnicode: '✝', element: '土', gradientKey: 'major',
+    keywordsZh: ['傳統', '信仰', '教導', '習俗', '精神指引'],
+    keywordsReversedZh: ['反叛', '突破傳統', '質疑信仰'],
+  },
+  {
+    id: 'major-06', nameZh: '戀人', nameEn: 'The Lovers', number: 6,
+    arcana: 'major', symbolUnicode: '♡', element: '風', gradientKey: 'major',
+    keywordsZh: ['愛', '選擇', '和諧', '價值觀', '連結'],
+    keywordsReversedZh: ['失調', '選擇困難', '價值觀衝突'],
+  },
+  {
+    id: 'major-07', nameZh: '戰車', nameEn: 'The Chariot', number: 7,
+    arcana: 'major', symbolUnicode: '⚡', element: '水', gradientKey: 'major',
+    keywordsZh: ['意志', '勝利', '決心', '控制', '前進'],
+    keywordsReversedZh: ['失控', '侵略性', '缺乏方向'],
+  },
+  {
+    id: 'major-08', nameZh: '力量', nameEn: 'Strength', number: 8,
+    arcana: 'major', symbolUnicode: '∞', element: '火', gradientKey: 'major',
+    keywordsZh: ['勇氣', '耐心', '內在力量', '慈悲', '自律'],
+    keywordsReversedZh: ['軟弱', '自我懷疑', '缺乏自制'],
+  },
+  {
+    id: 'major-09', nameZh: '隱士', nameEn: 'The Hermit', number: 9,
+    arcana: 'major', symbolUnicode: '🕯', element: '土', gradientKey: 'major',
+    keywordsZh: ['內省', '孤獨', '智慧', '引導', '尋求'],
+    keywordsReversedZh: ['孤立', '排斥他人', '固執'],
+  },
+  {
+    id: 'major-10', nameZh: '命運之輪', nameEn: 'Wheel of Fortune', number: 10,
+    arcana: 'major', symbolUnicode: '⊕', element: '火', gradientKey: 'major',
+    keywordsZh: ['命運', '轉機', '循環', '機遇', '變化'],
+    keywordsReversedZh: ['壞運', '抗拒變化', '宿命感'],
+  },
+  {
+    id: 'major-11', nameZh: '正義', nameEn: 'Justice', number: 11,
+    arcana: 'major', symbolUnicode: '⚖', element: '風', gradientKey: 'major',
+    keywordsZh: ['公正', '真相', '因果', '平衡', '法律'],
+    keywordsReversedZh: ['不公', '逃避責任', '不誠實'],
+  },
+  {
+    id: 'major-12', nameZh: '吊人', nameEn: 'The Hanged Man', number: 12,
+    arcana: 'major', symbolUnicode: '⊗', element: '水', gradientKey: 'major',
+    keywordsZh: ['犧牲', '暫停', '新視角', '臣服', '等待'],
+    keywordsReversedZh: ['拖延', '固執', '無謂犧牲'],
+  },
+  {
+    id: 'major-13', nameZh: '死神', nameEn: 'Death', number: 13,
+    arcana: 'major', symbolUnicode: '☩', element: '水', gradientKey: 'major',
+    keywordsZh: ['轉化', '結束', '蛻變', '過渡', '放手'],
+    keywordsReversedZh: ['抗拒改變', '停滯不前', '恐懼終結'],
+  },
+  {
+    id: 'major-14', nameZh: '節制', nameEn: 'Temperance', number: 14,
+    arcana: 'major', symbolUnicode: '☯', element: '火', gradientKey: 'major',
+    keywordsZh: ['平衡', '耐心', '調和', '適度', '目的'],
+    keywordsReversedZh: ['失衡', '過度', '缺乏遠見'],
+  },
+  {
+    id: 'major-15', nameZh: '惡魔', nameEn: 'The Devil', number: 15,
+    arcana: 'major', symbolUnicode: '⛧', element: '土', gradientKey: 'major',
+    keywordsZh: ['束縛', '慾望', '陰影', '物質', '依賴'],
+    keywordsReversedZh: ['掙脫束縛', '覺醒', '重獲自由'],
+  },
+  {
+    id: 'major-16', nameZh: '塔', nameEn: 'The Tower', number: 16,
+    arcana: 'major', symbolUnicode: '⚡', element: '火', gradientKey: 'major',
+    keywordsZh: ['突變', '混亂', '啟示', '崩塌', '解放'],
+    keywordsReversedZh: ['恐懼變化', '延遲崩塌', '避免災難'],
+  },
+  {
+    id: 'major-17', nameZh: '星星', nameEn: 'The Star', number: 17,
+    arcana: 'major', symbolUnicode: '★', element: '風', gradientKey: 'major',
+    keywordsZh: ['希望', '靈感', '平靜', '更新', '指引'],
+    keywordsReversedZh: ['絕望', '幻滅', '失去方向'],
+  },
+  {
+    id: 'major-18', nameZh: '月亮', nameEn: 'The Moon', number: 18,
+    arcana: 'major', symbolUnicode: '🌙', element: '水', gradientKey: 'major',
+    keywordsZh: ['幻象', '恐懼', '潛意識', '直覺', '迷霧'],
+    keywordsReversedZh: ['困惑消散', '恐懼釋放', '真相浮現'],
+  },
+  {
+    id: 'major-19', nameZh: '太陽', nameEn: 'The Sun', number: 19,
+    arcana: 'major', symbolUnicode: '☀', element: '火', gradientKey: 'major',
+    keywordsZh: ['喜悅', '成功', '活力', '樂觀', '光明'],
+    keywordsReversedZh: ['過度樂觀', '短暫的快樂', '缺乏熱情'],
+  },
+  {
+    id: 'major-20', nameZh: '審判', nameEn: 'Judgement', number: 20,
+    arcana: 'major', symbolUnicode: '⚜', element: '火', gradientKey: 'major',
+    keywordsZh: ['覺醒', '重生', '召喚', '赦免', '反思'],
+    keywordsReversedZh: ['自我懷疑', '拒絕覺醒', '遺憾'],
+  },
+  {
+    id: 'major-21', nameZh: '世界', nameEn: 'The World', number: 21,
+    arcana: 'major', symbolUnicode: '◎', element: '土', gradientKey: 'major',
+    keywordsZh: ['完成', '整合', '成就', '圓滿', '旅程終點'],
+    keywordsReversedZh: ['未完成', '停滯', '缺乏閉合'],
+  },
+];
